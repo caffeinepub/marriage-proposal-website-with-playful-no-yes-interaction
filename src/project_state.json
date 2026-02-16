@@ -1,0 +1,135 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 11,
+  "summary": "Build a marriage-proposal website for the user's husband that asks \"Will you marry me?\", prevents selecting \"No\" (\"No\" redirects to \"Yes\"), and prominently displays the husband's name on the page/screens.",
+  "architectural_notes": [
+    "Set the configurable husband name value to \"VIKAS RASWATE\" (replace the default \"John\") and ensure it propagates across all screens.",
+    "Deployment identifier/domain slug selected by user: use the example #2 domain (\"marry-me-vikas\") to satisfy slug validation (5–50 chars; letters/numbers/hyphens only) and enable generating a shareable public URL."
+  ],
+  "known_issues": [
+    "Deployment/domain slug validation error: domain must be 5–50 chars and contain only letters, numbers, and hyphens."
+  ],
+  "isFixRequest": true,
+  "existing_features": [
+    {
+      "id": "feature-create-a-single-page-proposal-experience-that-prominently-asks-the-user-will-you-marry-me-and-presents-two-choices-yes-and-no",
+      "title": "Create a single-page proposal experience that prominently asks the user: \"Will you marry me?\" and presents two choices: \"Yes\" and \"No\".",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-the-constraint-that-the-user-cannot-successfully-choose-no-if-the-user-attempts-to-select-no-the-ui-must-immediately-present-a-yes-outcome-e-g-a-modal-prompt-that-routes-the-interaction-to-yes-or-flips-the-choice-to-yes",
+      "title": "Implement the constraint that the user cannot successfully choose \"No\": if the user attempts to select \"No\", the UI must immediately present a \"Yes\" outcome (e.g., a modal/prompt that routes the interaction to \"Yes\" or flips the choice to \"Yes\").",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-celebratory-yes-success-view-state-after-the-user-confirms-yes-e-g-heartfelt-message-simple-animation-such-as-confetti-and-an-option-to-replay-return",
+      "title": "Add a celebratory \"Yes\" success view/state after the user confirms \"Yes\" (e.g., heartfelt message, simple animation such as confetti, and an option to replay/return).",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-apply-a-cohesive-romantic-visual-theme-colors-typography-spacing-and-components-consistently-across-the-page-without-using-a-blue-purple-dominant-palette",
+      "title": "Apply a cohesive romantic visual theme (colors, typography, spacing, and components) consistently across the page without using a blue/purple-dominant palette.",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-generated-static-image-assets-to-support-the-romantic-theme-and-render-them-in-the-ui-from-the-frontend-static-assets-directory",
+      "title": "Add generated static image assets to support the romantic theme and render them in the UI from the frontend static assets directory.",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-prominently-displayed-husband-s-name-to-the-proposal-ui-and-ensure-the-same-name-is-visible-on-1-the-main-question-screen-2-the-no-yes-dialog-and-3-the-yes-success-screen-implement-this-as-a-single-configurable-value-for-example-a-constant-or-a-top-level-prop-so-the-name-can-be-changed-in-one-place-without-searching-through-multiple-components",
+      "title": "Add a prominently displayed husband's name to the proposal UI and ensure the same name is visible on (1) the main question screen, (2) the No→Yes dialog, and (3) the Yes success screen. Implement this as a single configurable value (for example, a constant or a top-level prop) so the name can be changed in one place without searching through multiple components.",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-single-source-of-truth-husband-name-configuration-so-the-displayed-name-is-exactly-vikas-raswate-everywhere-it-is-rendered-in-the-proposal-experience",
+      "title": "Update the single source-of-truth husband name configuration so the displayed name is exactly \"VIKAS RASWATE\" everywhere it is rendered in the proposal experience.",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-share-section-to-the-proposal-ui-that-shows-the-current-page-url-the-link-the-user-can-send-and-provides-a-one-click-copy-link-action",
+      "title": "Add a share section to the proposal UI that shows the current page URL (the link the user can send) and provides a one-click \"Copy link\" action.",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-ensure-the-shared-link-opens-the-proposal-correctly-when-loaded-directly-fresh-tab-hard-refresh-and-does-not-require-any-prior-navigation-state",
+      "title": "Ensure the shared link opens the proposal correctly when loaded directly (fresh tab / hard refresh) and does not require any prior navigation state.",
+      "reqIds": [
+        "REQ-9"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-resolve-the-deployment-domain-slug-validation-failure-by-ensuring-the-app-s-deployment-identifier-uses-only-letters-numbers-and-hyphens-and-is-5-50-characters-long-so-a-public-url-can-be-generated-and-shared",
+      "title": "Resolve the deployment/domain slug validation failure by ensuring the app’s deployment identifier uses only letters, numbers, and hyphens and is 5–50 characters long (so a public URL can be generated and shared).",
+      "reqIds": [
+        "REQ-10"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-set-the-app-deployment-identifier-domain-slug-to-the-user-selected-option-2-marry-me-vikas-ensuring-it-is-5-50-characters-and-contains-only-lowercase-letters-numbers-and-hyphens-no-spaces",
+      "title": "Set the app deployment identifier/domain slug to the user-selected option #2: \"marry-me-vikas\", ensuring it is 5–50 characters and contains only lowercase letters, numbers, and hyphens (no spaces).",
+      "reqIds": [
+        "REQ-11"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-redeploy-the-application-using-the-updated-deployment-identifier-and-ensure-a-public-shareable-deployment-link-is-generated-successfully",
+      "title": "Redeploy the application using the updated deployment identifier and ensure a public, shareable deployment link is generated successfully.",
+      "reqIds": [
+        "REQ-12"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Create a marriage proposal website for the user's husband where only \"Yes\" can be chosen; selecting \"No\" should pop/redirect to \"Yes\" while asking \"Will you marry me?\"",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Display the husband's name prominently in the proposal UI (e.g., on the main question screen and related outcome screens).",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Provide a shareable public link/URL so the user can send the proposal site to her husband and it opens when he clicks it.",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "Marriage proposal website with playful 'No' → 'Yes' interaction",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

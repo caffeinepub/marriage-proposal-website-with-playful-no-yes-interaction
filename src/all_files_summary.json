@@ -1,0 +1,22 @@
+{
+  "backend/main.mo": "Defines an empty Motoko actor with no methods.",
+  "feature_evidence.json": "Stores feature evidence linking deployment slug and redeployment features to involved files, components, and tests.",
+  "frontend-file-summaries.txt": "Contains prewritten one-line summaries for key frontend components, config files, and styling.",
+  "frontend/DEPLOYMENT.md": "Explains deployment slug rules, redeployment steps, verification checks, and troubleshooting.",
+  "frontend/index.css": "Defines global Tailwind layers, OKLCH color variables, dark mode overrides, and base styling.",
+  "frontend/index.html": "Root HTML document that mounts the React app and loads main.tsx.",
+  "frontend/src/App.tsx": "Main React component that validates the deployment slug and renders the proposal experience with a footer.",
+  "frontend/src/components/ConfettiBurst.tsx": "Renders floating heart and sparkle animations for celebration effects.",
+  "frontend/src/components/Footer.tsx": "Displays footer with year, animated heart icon, and attribution link containing encoded app identifier.",
+  "frontend/src/components/NoToYesDialog.tsx": "Modal that appears on ‘No’, auto-confirms after 3 seconds, and encourages saying Yes using themed visuals.",
+  "frontend/src/components/ProposalExperience.tsx": "Controls the proposal flow, handling Yes/No logic, dialog display, and transitioning to the success view.",
+  "frontend/src/components/YesSuccessView.tsx": "Shows the celebratory success screen with confetti, messages, and a restart button.",
+  "frontend/src/config/deploymentSlug.ts": "Defines and validates the deployment slug, enforcing length and character rules.",
+  "frontend/src/config/proposalConfig.ts": "Exports the husband's name as a shared configuration value.",
+  "frontend/src/hooks/useActor.ts": "Creates and manages a backend actor based on user identity, refreshing dependent queries when identity changes.",
+  "frontend/src/hooks/useInternetIdentity.ts": "Provides a React context and provider for Internet Identity authentication, handling identity loading, login, logout, and status tracking.",
+  "frontend/src/index.css": "Defines Tailwind base styles, color variables, dark mode themes, and custom animations for the romantic visual design.",
+  "frontend/src/main.tsx": "Bootstraps the React app, wrapping it with React Query and the Internet Identity provider.",
+  "frontend/tailwind.config.js": "Configures Tailwind theme extensions, color mappings to CSS variables, plugins, and container settings.",
+  "project_state.json": "Stores project configuration, requirements, and state metadata for building the marriage‑proposal website."
+}

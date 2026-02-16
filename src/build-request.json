@@ -1,0 +1,65 @@
+{
+  "kind": "build_request",
+  "title": "Fix deployment by setting a valid domain slug (user selected option 2)",
+  "priority": "high",
+  "requirements": [
+    {
+      "id": "REQ-11",
+      "text": "Set the app deployment identifier/domain slug to the user-selected option #2: \"marry-me-vikas\", ensuring it is 5–50 characters and contains only lowercase letters, numbers, and hyphens (no spaces).",
+      "target": "unknown",
+      "source": {
+        "messageIds": [
+          "msg-5"
+        ],
+        "quotes": [
+          "2 ONE"
+        ]
+      },
+      "acceptanceCriteria": [
+        "The configured deployment identifier is exactly \"marry-me-vikas\".",
+        "The deployment identifier passes validation rules (5–50 chars; only letters, numbers, hyphens)."
+      ]
+    },
+    {
+      "id": "REQ-12",
+      "text": "Redeploy the application using the updated deployment identifier and ensure a public, shareable deployment link is generated successfully.",
+      "target": "unknown",
+      "source": {
+        "messageIds": [
+          "msg-5"
+        ],
+        "quotes": [
+          "2 ONE"
+        ]
+      },
+      "acceptanceCriteria": [
+        "A deployment completes without the prior domain/slug validation failure.",
+        "A public URL is generated and can be shared."
+      ]
+    }
+  ],
+  "constraints": [
+    "Use English for any user-facing text.",
+    "Do not edit any files under frontend/src/components/ui (read-only).",
+    "Do not edit frontend/src/hooks/useInternetIdentity.ts, frontend/src/hooks/useInternetIdentity.tsx, frontend/src/hooks/useActor.ts, or frontend/src/main.tsx.",
+    "Backend must remain a single Motoko actor (all logic in backend/main.mo); only create backend/migration.mo if state migration is required."
+  ],
+  "nonGoals": [
+    "Changing the proposal UI/UX, copy, theme, husband name, share section behavior, or proposal flow logic.",
+    "Adding any new backend features or persistence."
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  },
+  "userProfileUpdate": {
+    "goalsToAdd": [],
+    "goalsToRemove": [],
+    "preferencesToAdd": [],
+    "preferencesToRemove": [],
+    "miscToAdd": [],
+    "miscToRemove": [],
+    "fieldsToSet": {},
+    "fieldsToDelete": []
+  }
+}

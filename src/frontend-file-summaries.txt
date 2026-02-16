@@ -1,0 +1,13 @@
+{
+  "frontend/src/App.tsx": "Main application component that renders the proposal experience with a romantic gradient background, footer, and validates the deployment slug on initialization.",
+  "frontend/src/components/ProposalExperience.tsx": "Core proposal component that displays the husband's name prominently above the \"Will you marry me?\" heading, manages state between question and success views, and handles the playful No→Yes interaction.",
+  "frontend/src/components/NoToYesDialog.tsx": "Modal dialog that appears when \"No\" is clicked, displaying the husband's name in the message content while playfully redirecting the user to say \"Yes\" with auto-confirmation after 3 seconds.",
+  "frontend/src/components/YesSuccessView.tsx": "Celebratory success screen that prominently displays the husband's name in the success message, featuring animated hearts, sparkles, and a \"start over\" button.",
+  "frontend/src/components/ConfettiBurst.tsx": "Lightweight CSS-based celebratory animation component that displays floating hearts and twinkling sparkles across the screen.",
+  "frontend/src/components/Footer.tsx": "Footer component with copyright, love icon, and attribution link to caffeine.ai with UTM tracking parameters.",
+  "frontend/src/index.css": "Global styles with romantic warm OKLCH color palette (rose/pink tones), custom animations for floating hearts, twinkling sparkles, and Inter font family.",
+  "frontend/tailwind.config.js": "Tailwind configuration extended with romantic color tokens, custom border radii (xl, 2xl), Inter font family, and enhanced spacing for the proposal theme.",
+  "frontend/src/config/proposalConfig.ts": "Configuration file that exports the husband's name \"VIKAS RASWATE\" as a single source of truth for use across all proposal screens.",
+  "frontend/src/config/deploymentSlug.ts": "Exports the deployment identifier \"marry-me-vikas\" as a constant with validation helpers that enforce the 5-50 character, lowercase/number/hyphen rules required for successful deployment.",
+  "frontend/DEPLOYMENT.md": "Documentation file that describes the deployment identifier configuration, redeploy steps, verification process, and troubleshooting guidance for the \"marry-me-vikas\" deployment slug."
+}

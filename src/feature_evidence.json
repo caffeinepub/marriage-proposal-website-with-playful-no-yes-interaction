@@ -1,0 +1,43 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-set-the-app-deployment-identifier-domain-slug-to-the-user-selected-option-2-marry-me-vikas-ensuring-it-is-5-50-characters-and-contains-only-lowercase-letters-numbers-and-hyphens-no-spaces",
+      "featureTitle": "Set the app deployment identifier/domain slug to the user-selected option #2: \"marry-me-vikas\", ensuring it is 5–50 characters and contains only lowercase letters, numbers, and hyphens (no spaces).",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/config/deploymentSlug.ts"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-11"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-redeploy-the-application-using-the-updated-deployment-identifier-and-ensure-a-public-shareable-deployment-link-is-generated-successfully",
+      "featureTitle": "Redeploy the application using the updated deployment identifier and ensure a public, shareable deployment link is generated successfully.",
+      "files": [
+        "frontend/DEPLOYMENT.md",
+        "frontend/src/config/deploymentSlug.ts"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-12"
+      ],
+      "confidence": "high"
+    }
+  ]
+}
